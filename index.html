@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cataloguethisweek: Savings Engine - Access Weekly Deal Data</title>
+    <meta name="description" content="Discover the latest Offers This Week from Lidl, Costco, and more at cataloguethisweek.com. Save money with weekly supermarket deals in the US, UK, Germany, Canada, Australia, South Africa.">
+    <meta name="keywords" content="Weekly ad, Weekly flyer, Offers this week, Catalogue this week, Specials this week, Aldi, Lidl, Publix, ShopRite, Coles Australia, Rewe Prospekt, Walmart flyer, Makro specials">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Fira Code', monospace;
+            background-color: #0a0a1a;
+            background-image: 
+                linear-gradient(rgba(0, 255, 255, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 255, 255, 0.05) 1px, transparent 1px);
+            background-size: 20px 20px;
+            color: #e0e0e0;
+        }
+        .cyber-card {
+            background: rgba(10, 10, 26, 0.8);
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            border: 1px solid #00ffff;
+            box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+        .cyber-card:hover {
+            box-shadow: 0 0 25px rgba(0, 255, 255, 0.5);
+            transform: translateY(-5px);
+        }
+        .neon-text {
+            color: #00ffff;
+            text-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff;
+        }
+        .neon-heading {
+            color: #39ff14;
+            text-shadow: 0 0 5px #39ff14;
+        }
+        .nav-link {
+            position: relative;
+            padding: 5px 0;
+            overflow: hidden;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: -100%;
+            width: 100%;
+            height: 2px;
+            background: #ff00ff;
+            transition: left 0.3s;
+        }
+        .nav-link:hover::after {
+            left: 0;
+        }
+    </style>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="antialiased">
+
+    <div class="container mx-auto px-4 py-8">
+
+        <!-- Header -->
+        <header class="cyber-card p-6 mb-8 text-center border-[#ff00ff]">
+            <h1 class="text-5xl font-bold tracking-wider neon-text" style="color: #ff00ff;">Cataloguethisweek</h1>
+            <p class="text-lg mt-2 text-gray-300">Your High-Efficiency Savings Engine</p>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="cyber-card p-4 mb-8">
+            <ul class="flex justify-center items-center space-x-6 md:space-x-10 text-lg">
+                <li><a href="index.html" class="nav-link font-semibold">Home</a></li>
+                <li><a href="offers.html" class="nav-link font-semibold">Protocols</a></li>
+                <li><a href="about.html" class="nav-link font-semibold">About</a></li>
+                <li><a href="country.html" class="nav-link font-semibold">Nodes</a></li>
+                <li><a href="contact.html" class="nav-link font-semibold">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Main Content -->
+            <main class="lg:col-span-2 space-y-8">
+                <section class="cyber-card p-8">
+                    <h2 class="text-3xl font-bold mb-4 neon-heading">Access Real-Time Deal Data Streams</h2>
+                    <p class="text-gray-300 leading-relaxed">
+                        Welcome to the Cataloguethisweek data hub, your command center for optimizing grocery expenditure. We process and aggregate the latest <a href="https://cataloguethisweek.com" class="text-[#00ffff] hover:underline">Offers this week</a> from retail nodes across the globe. Our system scans every <a href="https://cataloguethisweek.com/category/za/shoprite-special-for-this-week/" class="text-[#00ffff] hover:underline">weekly ad</a> and flyer, parsing data to deliver actionable savings intelligence directly to you. Access the <a href="https://cataloguethisweek.com/category/za/makro-specials-this-week/" class="text-[#00ffff] hover:underline">specials this week</a> before they go public.
+                    </p>
+                    <p class="text-gray-300 leading-relaxed mt-4">
+                        Our mission protocol is to maximize your resource allocation. Interface with deal streams from retailers like <a href="https://cataloguethisweek.com/category/uk/lidl-offers-this-week/" class="text-[#00ffff] hover:underline">Lidl</a> and <a href="https://cataloguethisweek.com/category/uk/aldi-offers-this-week/" class="text-[#00ffff] hover:underline">Aldi</a> across regional networks like the UK and South Africa. The <a href="https://cataloguethisweek.com" class="text-[#00ffff] hover:underline">catalogue this week</a> is your primary tool for executing precision shopping strategies.
+                    </p>
+                </section>
+
+                <section>
+                    <h2 class="text-4xl font-bold mb-6 text-center neon-heading">Latest Data Logs</h2>
+                    <div class="space-y-6">
+                        <!-- Articles List -->
+                        <div class="cyber-card p-6">
+                            <h3 class="text-2xl font-semibold mb-2 text-[#ff00ff]">Aldi UK: Hacking the Weekly Savings Algorithm</h3>
+                            <p class="text-gray-400 mb-4">Analyze Aldi's weekly data drops. From fresh produce value glitches to limited hardware releases, learn to optimize your acquisition protocol.</p>
+                            <a href="uk-aldi-offers-this-week.html" class="text-[#39ff14] font-semibold hover:underline">Read Analysis &rarr;</a>
+                        </div>
+                        <div class="cyber-card p-6">
+                            <h3 class="text-2xl font-semibold mb-2 text-[#ff00ff]">Asda UK: Decoding the Rollback Matrix</h3>
+                            <p class="text-gray-400 mb-4">Asda offers a complex system of price reductions. This log explores their 'Rollback' protocol to identify maximum value targets.</p>
+                            <a href="uk-asda-offers-this-week.html" class="text-[#39ff14] font-semibold hover:underline">Read Analysis &rarr;</a>
+                        </div>
+                        <div class="cyber-card p-6">
+                            <h3 class="text-2xl font-semibold mb-2 text-[#ff00ff]">Makro ZA: Bulk Data, Bulk Savings</h3>
+                            <p class="text-gray-400 mb-4">Makro's system is built on bulk acquisition. This analysis covers strategies for leveraging volume to achieve significant cost reduction.</p>
+                            <a href="za-makro-specials-this-week.html" class="text-[#39ff14] font-semibold hover:underline">Read Analysis &rarr;</a>
+                        </div>
+                        <div class="cyber-card p-6">
+                            <h3 class="text-2xl font-semibold mb-2 text-[#ff00ff]">Checkers ZA: Accessing Premium Quality Nodes</h3>
+                            <p class="text-gray-400 mb-4">The Checkers network provides access to high-quality goods. This log details how to find value glitches within their premium product lines.</p>
+                            <a href="za-checkers-catalogue-specials.html" class="text-[#39ff14] font-semibold hover:underline">Read Analysis &rarr;</a>
+                        </div>
+                         <div class="cyber-card p-6">
+                            <h3 class="text-2xl font-semibold mb-2 text-[#ff00ff]">Pick n Pay ZA: Optimizing Your Smart Shopper Protocol</h3>
+                            <p class="text-gray-400 mb-4">Their loyalty system is a powerful tool. Learn to optimize the Smart Shopper protocol for maximum point accumulation and redemption efficiency.</p>
+                            <a href="za-pick-n-pay-catalogue-specials-this-week.html" class="text-[#39ff14] font-semibold hover:underline">Read Analysis &rarr;</a>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <!-- Sidebar -->
+            <aside class="space-y-8">
+                <div class="cyber-card p-6">
+                    <h3 class="text-2xl font-bold mb-4 border-b-2 border-[#39ff14] pb-2 neon-heading">Live Deal Streams</h3>
+                    <ul class="space-y-3 text-gray-300">
+                        <li><a href="uk-lidl-offers-this-week.html" class="hover:text-[#00ffff]">> Lidl UK Offers</a></li>
+                        <li><a href="uk-sainsburys-offers-this-week.html" class="hover:text-[#00ffff]">> Sainsbury's Promos</a></li>
+                        <li><a href="za-shoprite-special-for-this-week.html" class="hover:text-[#00ffff]">> Shoprite ZA Specials</a></li>
+                        <li><a href="uk-costco-uk-offers.html" class="hover:text-[#00ffff]">> Costco UK Deals</a></li>
+                        <li><a href="za-food-lovers-market-special.html" class="hover:text-[#00ffff]">> Food Lover's Market</a></li>
+                        <li><a href="uk-morrison-supermarket-offers.html" class="hover:text-[#00ffff]">> Morrison's Offers</a></li>
+                    </ul>
+                </div>
+                <div class="cyber-card p-6 text-center border-[#ff00ff]">
+                    <p class="text-lg font-semibold">"Scan the best supermarket deals, updated in real-time at <a href="https://cataloguethisweek.com" class="text-[#00ffff] hover:underline">cataloguethisweek.com</a>".</p>
+                </div>
+            </aside>
+        </div>
+
+        <!-- Footer -->
+        <footer class="text-center mt-12 pt-6 border-t border-gray-700">
+            <p>&copy; 2024 Cataloguethisweek – All rights reserved</p>
+        </footer>
+
+    </div>
+
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

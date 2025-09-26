@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regional Data Nodes - Cataloguethisweek Savings Engine</title>
+    <meta name="description" content="Explore supermarket deals by country. Access catalogues and flyers for our data nodes in the UK, South Africa, and more.">
+    <meta name="keywords" content="deals by country, uk supermarkets, south africa supermarkets, international catalogues">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Fira Code', monospace;
+            background-color: #0a0a1a;
+            background-image: 
+                linear-gradient(rgba(0, 255, 255, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 255, 255, 0.05) 1px, transparent 1px);
+            background-size: 20px 20px;
+            color: #e0e0e0;
+        }
+        .cyber-card {
+            background: rgba(10, 10, 26, 0.8);
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            border: 1px solid #00ffff;
+            box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+        }
+        .neon-text {
+            color: #00ffff;
+            text-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff;
+        }
+         .neon-heading {
+            color: #39ff14;
+            text-shadow: 0 0 5px #39ff14;
+        }
+        .nav-link {
+            position: relative;
+            padding: 5px 0;
+            overflow: hidden;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: -100%;
+            width: 100%;
+            height: 2px;
+            background: #ff00ff;
+            transition: left 0.3s;
+        }
+        .nav-link:hover::after {
+            left: 0;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div class="container mx-auto px-4 py-8">
+
+        <!-- Header -->
+        <header class="cyber-card p-6 mb-8 text-center border-[#ff00ff]">
+            <a href="index.html" class="text-5xl font-bold tracking-wider neon-text" style="color: #ff00ff;">Cataloguethisweek</a>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="cyber-card p-4 mb-8">
+             <ul class="flex justify-center items-center space-x-6 md:space-x-10 text-lg">
+                <li><a href="index.html" class="nav-link font-semibold">Home</a></li>
+                <li><a href="offers.html" class="nav-link font-semibold">Protocols</a></li>
+                <li><a href="about.html" class="nav-link font-semibold">About</a></li>
+                <li><a href="country.html" class="nav-link font-semibold">Nodes</a></li>
+                <li><a href="contact.html" class="nav-link font-semibold">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="cyber-card p-8">
+            <h1 class="text-4xl font-bold mb-6 neon-heading">Accessing Regional Data Nodes</h1>
+            <p class="text-gray-300 leading-relaxed mb-8">
+                Acquisition protocols and retail networks vary significantly between geographic nodes. Our system at <a href="https://cataloguethisweek.com" class="text-[#00ffff] hover:underline">Cataloguethisweek</a> is engineered to interface with a wide array of regions to meet your needs, regardless of your location.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="cyber-card p-6 border-[#ff00ff]">
+                    <h2 class="text-2xl font-semibold mb-2 text-[#ff00ff]">United Kingdom (UK) Node</h2>
+                    <p class="text-gray-400">Access deal streams from major operators like <a href="https://cataloguethisweek.com/category/uk/tesco-offers-this-week/" class="text-[#00ffff] hover:underline">Tesco</a>, <a href="https://cataloguethisweek.com/category/uk/sainsburys-offers-this-week/" class="text-[#00ffff] hover:underline">Sainsbury's</a>, and high-efficiency discounters <a href="https://cataloguethisweek.com/category/uk/aldi-offers-this-week/" class="text-[#00ffff] hover:underline">Aldi</a> and <a href="https://cataloguethisweek.com/category/uk/lidl-offers-this-week/" class="text-[#00ffff] hover:underline">Lidl</a>. The UK network is highly competitive, yielding excellent savings opportunities weekly.</p>
+                </div>
+                <div class="cyber-card p-6 border-[#ff00ff]">
+                    <h2 class="text-2xl font-semibold mb-2 text-[#ff00ff]">South Africa (ZA) Node</h2>
+                    <p class="text-gray-400">Scan specials from key South African hubs including <a href="https://cataloguethisweek.com/category/za/checkers-catalogue-specials/" class="text-[#00ffff] hover:underline">Checkers</a>, <a href="https://cataloguethisweek.com/category/za/pick-n-pay-catalogue-specials-this-week/" class="text-[#00ffff] hover:underline">Pick n Pay</a>, <a href="https://cataloguethisweek.com/category/za/shoprite-special-for-this-week/" class="text-[#00ffff] hover:underline">Shoprite</a>, and the bulk-data specialist <a href="https://cataloguethisweek.com/category/za/makro-specials-this-week/" class="text-[#00ffff] hover:underline">Makro</a>.</p>
+                </div>
+                 <div class="cyber-card p-6 border-[#ff00ff]">
+                    <h2 class="text-2xl font-semibold mb-2 text-[#ff00ff]">United States (US) Node</h2>
+                    <p class="text-gray-400">STATUS: Integration pending. Soon, we will establish a data link to weekly ads from major US retailers like Walmart, Target, Kroger, and Publix. Stand by for network expansion.</p>
+                </div>
+                 <div class="cyber-card p-6 border-[#ff00ff]">
+                    <h2 class="text-2xl font-semibold mb-2 text-[#ff00ff]">Australia (AU) Node</h2>
+                    <p class="text-gray-400">STATUS: Network mapping in progress. We are preparing to integrate catalogues from Coles, Woolworths, and Aldi Australia to assist our users in the Oceanic region.</p>
+                </div>
+            </div>
+             <p class="text-gray-300 leading-relaxed mt-8">
+                Network coverage is continuously expanding. Interface with our main site for the most current list of active nodes and retail partners.
+            </p>
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center mt-12 pt-6 border-t border-gray-700">
+            <p>&copy; 2024 Cataloguethisweek – All rights reserved</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
